@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Library Book Reservation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Library Book Reservation</h1>
+    <div id="books"></div>
+    <hr/>
+    <h2>Reserve a book</h2>
+    <form id="reserveForm">
+      <label>Book ID: <input type="number" id="bookId" required></label><br>
+      <label>Your name: <input type="text" id="userName" required></label><br>
+      <button type="submit">Reserve</button>
+    </form>
+    <div id="reserveResult"></div>
+    <hr/>
+    <h2>Cancel reservation</h2>
+    <form id="cancelForm">
+      <label>Reservation ID: <input type="number" id="resId" required></label>
+      <button type="submit">Cancel</button>
+    </form>
+    <div id="cancelResult"></div>
+    <hr/>
+    <p>API docs: <a href="/docs" target="_blank">/docs</a></p>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
